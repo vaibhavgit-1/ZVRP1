@@ -1,0 +1,4 @@
+@EndUserText.label: 'Travel service vrp'
+define service Zsrv_travel_vrp {
+  expose ZC_Travel_vrp;
+}

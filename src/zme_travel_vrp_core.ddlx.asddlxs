@@ -1,0 +1,23 @@
+@Metadata.layer: #CORE
+annotate entity ZC_Travel_vrp
+    with 
+{
+    @UI.lineItem: [{ position: 10, label: 'Travel core' }]
+    @UI.selectionField: [{ position: 10 }]   
+    TravelId;
+    @UI.lineItem: [{ position: 20, label: 'Agency core' }]
+    AgencyId;
+    @UI.lineItem: [{ position: 30, label: 'Customer core' }]
+    CustomerId;
+//    BeginDate;
+//    EndDate;
+//    BookingFee;
+//    TotalPrice;
+//    CurrencyCode;
+//    Description;
+//    Status;
+//    Createdby;
+//    Createdat;
+//    Lastchangedby;
+//    Lastchangedat;
+}
