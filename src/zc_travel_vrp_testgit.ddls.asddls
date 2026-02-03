@@ -6,7 +6,7 @@
 define view entity ZC_TRAVEL_VRP_testgit
   as select from /dmo/travel
 {
-  key travel_id     as TravelId,
+  key travel_id     as TravelIdgit1,
       agency_id     as AgencyId,
       customer_id   as CustomerId,
       begin_date    as BeginDate,
